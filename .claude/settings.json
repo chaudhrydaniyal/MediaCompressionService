@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -D - -o /dev/null -F 'file=@C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/upload_test.jpg;type=image/jpeg' http://localhost:5155/api/images/compress)",
+      "Bash(find /c/Users/daniy/AppData/Local/Temp/MediaCompressionService -mindepth 1 2>&1)",
+      "Read(//c/Users/daniy/AppData/Local/Temp/MediaCompressionService/**)",
+      "Bash(curl -s -w '\\\\nHTTP Status: %{http_code}\\\\n' -F 'file=@C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/bad.txt;type=text/plain' http://localhost:5155/api/images/compress)",
+      "Bash(curl -s -w '\\\\nHTTP Status: %{http_code}\\\\n' -F 'notfile=@C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/upload_test.jpg;type=image/jpeg' http://localhost:5155/api/images/compress)",
+      "Bash(./ffmpeg/bin/ffmpeg.exe -f lavfi -i testsrc=size=400x300:rate=1 -frames:v 1 -y 'C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/test.png')",
+      "Bash(./ffmpeg/bin/ffmpeg.exe -f lavfi -i testsrc=size=400x300:rate=1 -frames:v 1 -y 'C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/test.webp')",
+      "Bash(curl -s -o 'C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/out.png' -w 'HTTP %{http_code}\\\\n' -F 'file=@C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/test.png;type=image/png' http://localhost:5155/api/images/compress)",
+      "Bash(xxd -l 8 'C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/out.png')",
+      "Bash(curl -s -o 'C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/out.webp' -w 'HTTP %{http_code}\\\\n' -F 'file=@C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/test.webp;type=image/webp' http://localhost:5155/api/images/compress)",
+      "Bash(kill 1776)",
+      "Bash(./ffmpeg/bin/ffmpeg.exe -f lavfi -i testsrc=size=640x480:rate=30 -f lavfi -i sine=frequency=1000:sample_rate=44100 -t 3 -pix_fmt yuv420p -c:v libx264 -preset ultrafast -crf 18 -c:a aac -y 'C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/test_input.mp4')",
+      "Bash(curl -s -o 'C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/compressed_output.mp4' -w 'HTTP Status: %{http_code}\\\\n' -F 'file=@C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/test_input.mp4;type=video/mp4' http://localhost:5155/api/videos/compress)",
+      "Bash(xxd -l 12 -s 4 'C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/compressed_output.mp4')",
+      "Bash(curl -s -D - -o /dev/null -F 'file=@C:\\\\Users\\\\daniy\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-daniy-Desktop-Tribox-MediaCompressionService\\\\344241a7-4b00-46f5-afa9-a57437f3b3b7\\\\scratchpad/test_input.mp4;type=video/mp4' http://localhost:5155/api/videos/compress)"
+    ]
+  }
+}

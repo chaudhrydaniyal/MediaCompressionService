@@ -1,0 +1,24 @@
+## .NET
+bin/
+obj/
+out/
+
+## Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+## Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+## FFmpeg binaries (too large for git; download separately, see README)
+ffmpeg/bin/*.exe
+
+## OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MediaCompression.Api/MediaCompression.Api.csproj" />
+    <Project Path="src/MediaCompression.Application/MediaCompression.Application.csproj" />
+    <Project Path="src/MediaCompression.Domain/MediaCompression.Domain.csproj" />
+    <Project Path="src/MediaCompression.Infrastructure/MediaCompression.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MediaCompression.Tests/MediaCompression.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,6 @@
+@MediaCompression.Api_HostAddress = http://localhost:5155
+
+GET {{MediaCompression.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
